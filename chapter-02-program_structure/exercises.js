@@ -114,11 +114,13 @@ export const firstDivisible = (start, divisor) => {
     throw new RangeError("divisor must not be 0"); // would loop forever
   }
 
-  let found;
-  for (let current = start; ; current++) {
-    if (current % divisor === 0) {
-      return found
+  let i;
+  for (i = start; ; i++) {
+    if (i % divisor === 0) {
+      break;
     }
   }
+
+  return i;
 };
 
